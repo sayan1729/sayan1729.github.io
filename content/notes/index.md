@@ -32,11 +32,12 @@ Here's a collection of lecture notes I've taken over the years.
 - General Mechanics [PDF](gmech.pdf)
 - Advanced Topology [PDF](top.pdf)
 - Module Theory [PDF](module.pdf)
+- Statistics IV [PDF](stats.pdf)
 
 #### Past Semesters
 
 - Field Theory and Canonical Forms of Matrices [PDF](galois.pdf)
-- Group Theory
+- Group Theory [PDF](grp.pdf)
 - Linear Algebra [PDF](la.pdf)
-- Ring Theory
+- Ring Theory [PDF](ring.pdf)
 - Algebraic Number Theory (NPTEL) [PDF](ant.pdf)
